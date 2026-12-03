@@ -1,0 +1,14 @@
+[
+    {
+        "descricao": "Rua",
+        "concluida": true
+    },
+    {
+        "descricao": "Tarefa",
+        "concluida": false
+    },
+    {
+        "descricao": "Limpa a casa",
+        "concluida": true
+    }
+]
